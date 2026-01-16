@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Rodapé - Aprendizado</title>
+</head>
+<body>
+  <!-- Cabeçalho com bandeiras de idioma -->
+  <header>
+    <div class="language-selector">
+      <!-- Bandeira do Brasil (Português) -->
+      <img src="https://flagcdn.com/w20/br.png" alt="Português" class="flag" data-lang="pt-BR">
+      <!-- Bandeira dos EUA (Inglês) -->
+      <img src="https://flagcdn.com/w20/us.png" alt="English" class="flag" data-lang="en-US">
+      <!-- Bandeira da Espanha (Espanhol) -->
+      <img src="https://flagcdn.com/w20/es.png" alt="Español" class="flag" data-lang="es-ES">
+    </div>
+  </header>
+
+  <main></main>
+
+  <!-- Rodapé com conteúdo traduzível -->
+  <footer>
+    <!-- Bloco: Localização -->
+    <div class="footer-coluna">
+      <span class="titulo1" data-i18n="localizacao">Localização</span>
+      <span class="detalhe" data-i18n="endereco">Av. Salvador Allende, 971<br>Recreio dos Bandeirantes - RJ</span>
+      
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.5163307495245!2d-43.40125701316478!3d-22.968033286448303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bdbe2d9e5ae55%3A0xb9fa7313ce6c2003!2sAv.%20Salvador%20Allende%2C%20971%20-%20Recreio%20dos%20Bandeirantes%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2022780-160!5e0!3m2!1spt-BR!2sbr!4v1767106543909!5m2!1spt-BR!2sbr"
+        width="125%"
+        height="120"
+        style="border:0; border-radius: 4px; margin-top: 10px;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <!-- Bloco: Entre em contato -->
+    <div class="footer-coluna">
+      <span class="titulo2" data-i18n="contato">Entre em contato</span>
+      <div class="contato-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/4598/4598206.png" alt="Telefone" class="icone-contato">
+        <span class="detalhe" data-i18n="telefone">(99) 99999-9999</span>
+      </div>
+      <div class="contato-item">
+        <img src="https://cdn.simpleicons.org/gmail/ffffff" alt="Email" class="icone-contato">
+        <span class="detalhe" data-i18n="email">siteteste@siteteste.com</span>
+      </div>
+      <span class="detalhe" data-i18n="horario">Horário de funcionamento: 08:00 às 18:00</span>
+    </div>
+
+    <!-- Bloco: Redes sociais -->
+    <div class="footer-coluna">
+      <span class="titulo3" data-i18n="redes">Redes sociais</span>
+      <div class="contato-item">
+        <img src="https://cdn.simpleicons.org/instagram/ffffff" alt="Instagram" class="icone-contato">
+        <span class="detalhe" data-i18n="instagram">Instagram</span>
+      </div>
+      <div class="contato-item">
+        <img src="https://cdn.simpleicons.org/facebook/ffffff" alt="Facebook" class="icone-contato">
+        <span class="detalhe" data-i18n="facebook">Facebook</span>
+      </div>
+      <div class="contato-item">
+        <img src="https://cdn.simpleicons.org/youtube/ffffff" alt="YouTube" class="icone-contato">
+        <span class="detalhe" data-i18n="youtube">YouTube</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ✅ Link para o arquivo JavaScript externo -->
+  <script src="script.js"></script>
+</body>
+</html>

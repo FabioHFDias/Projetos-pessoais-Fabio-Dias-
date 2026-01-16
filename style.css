@@ -1,0 +1,157 @@
+/* 
+   Define comportamento padrão para todos os elementos da página.
+   Isso é uma "redefinição" (reset) básica para garantir consistência entre navegadores.
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*
+   Estilo do cabeçalho (header)
+*/
+header {
+  background-color: blue;    /* Define a cor de fundo como azul */
+  height: 40px;              /* Altura fixa de 40 pixels */
+  padding: 0 20px;           /* Espaçamento interno: 0 em cima/baixo, 20px nas laterais */
+  display: flex;
+  justify-content: flex-end; /* Alinha o conteúdo (bandeiras) à direita */
+  align-items: center;       /* Centraliza verticalmente as bandeiras */
+}
+
+/*
+   Estilo do seletor de idioma (contêiner das bandeiras)
+*/
+.language-selector {
+  display: flex;
+  gap: 8px;                  /* Espaço entre as bandeiras */
+}
+
+/*
+   Estilo de cada bandeira
+*/
+.flag {
+  width: 24px;               /* Largura da bandeira */
+  height: auto;              /* Altura proporcional */
+  cursor: pointer;           /* Muda cursor para "mãozinha" ao passar */
+  border: 2px solid transparent; /* Borda transparente para manter layout ao destacar */
+  border-radius: 4px;        /* Cantos levemente arredondados */
+  transition: border-color 0.2s; /* Transição suave ao passar o mouse */
+}
+
+/* 
+   Efeito visual ao passar o mouse: borda branca
+*/
+.flag:hover {
+  border-color: white;
+}
+
+/*
+   Estilo do conteúdo principal (main)
+*/
+main {
+  background-color: rgb(245, 245, 248); /* Cor de fundo cinza claro (quase branca) */
+  height: 140px;                        /* Altura fixa para visualização no exemplo */
+  padding: 0 20px;                      /* Mesmo espaçamento lateral do header */
+}
+
+/* ───────────────── Rodapé ───────────────── */
+footer {
+  background-color: #000000;        /* Fundo preto */
+  height: auto;                    /* Aumentei a altura para caber 2 linhas */
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;          /* Alinhar no topo (não no centro vertical) */
+  padding: 30px 50px;               /* Mais espaço interno para respirar */
+  gap: 20px;                        /* Espaço entre colunas em telas menores */
+}
+
+/* Cada coluna do rodapé */
+.footer-coluna {
+  display: flex;
+  flex-direction: column;           /* Empilha título e detalhe verticalmente */
+  align-items: flex-start;          /* Alinha texto à esquerda dentro da coluna */
+  gap: 8px;                         /* Espaço entre título e detalhe */
+  max-width: 300px;                 /* Evita que colunas fiquem muito largas */
+}
+
+/* Estilo dos títulos */
+.titulo1 {                     /* ↑ Define um seletor de classe chamado "titulo1". Qualquer elemento HTML com class="titulo1" receberá esses estilos. */
+  color: #ffffff;            /* Define a cor do texto como branca (código hexadecimal #ffffff representa o branco). */
+  font-size: 2.1rem;           /* Define o tamanho da fonte como 2.1 vezes o tamanho base do elemento raiz (geralmente 16px no navegador, então ≈ 33.6px). */
+  font-weight: bold;           /* Define a espessura da fonte como "negrito" (bold). */
+  
+  /* text-align: right;            /* Alinha o texto à esquerda (valores comuns: left, center, right) */
+  
+  display: block;        /* Trata o elemento como bloco (garantido, mesmo que aplicado a um <span>) */
+  
+  /* Move o bloco inteiro para a direita (aumenta margem esquerda) */
+  margin-left: 100px;                /* Ajuste este valor para mover mais ou menos */
+
+  /* Opcional: define largura, se quiser controlar melhor */
+  /* width: fit-content; */         /* Faz o bloco ter só a largura do texto */
+}
+
+/* Estilo dos títulos */
+.titulo2 {
+  color: #ffffff;                   /* Texto branco */
+  font-size: 2.1rem;
+  font-weight: bold;
+
+}
+
+/* Estilo dos títulos */
+.titulo3 {
+  color: #ffffff;                   /* Texto branco */
+  font-size: 2.1rem;
+  font-weight: bold;
+  display: block;        /* Trata o elemento como bloco (garantido, mesmo que aplicado a um <span>) */
+  
+  /* Move o bloco inteiro para a direita (aumenta margem esquerda) */
+  margin-right: 100px;                /* Ajuste este valor para mover mais ou menos */
+  
+  /* Opcional: define largura, se quiser controlar melhor */
+  /* width: fit-content; */         /* Faz o bloco ter só a largura do texto */
+
+}
+
+/* Estilo dos detalhes (endereço, tel, redes) */
+.detalhe {
+  color: #ffffff;                   /* Texto branco */
+  font-size: 0.95rem;
+  line-height: 1.4;                 /* Melhora a leitura com múltiplas linhas */
+  cursor: pointer;
+
+}
+
+/* Estilo do iframe ( Mapa ) */
+footer iframe {
+  border: none;
+  border-radius: 6px;               /* Cantos levemente arredondados */
+  margin-top: 10px;
+  width: 125%;              /* aumenta ou diminui a largura do mapa */
+  height: 120px;            /* aumenta ou diminui o comprimento do mapa */
+}
+
+/* ───────────── Ícones de contato e redes sociais ───────────── */
+/* 
+   Cada linha que contém um ícone + texto (ex: telefone, email, Instagram)
+   Usa Flexbox para alinhar horizontalmente.
+*/
+.contato-item {
+  display: flex;                    /* Ativa layout flexível na linha */
+  align-items: center;              /* Centraliza verticalmente ícone e texto */
+  gap: 10px;                        /* Espaço entre o ícone e o texto */
+  margin: 4px 0;                    /* Espaço vertical acima e abaixo de cada item */
+}
+
+/*
+   Estilo aplicado a cada imagem de ícone (telefone, email, redes sociais).
+   Define tamanho fixo e evita que o ícone encolha em telas pequenas.
+*/
+.icone-contato {
+  width: 18px;                      /* Largura do ícone: 18 pixels */
+  height: 18px;                     /* Altura do ícone: 18 pixels */
+  flex-shrink: 0;                   /* Impede que o ícone reduza seu tamanho automaticamente */
+}
